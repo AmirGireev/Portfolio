@@ -1,17 +1,23 @@
 ---
 title: "Crisis Map"
-description: "A short description of Crisis Map."
+description: "A live map of disasters in Portugal"
 repo: "https://github.com/AmirGireev"
-tags: ["Placeholder"]
+url: "https://crisis-map-one.vercel.app"
+tags: ["Next.js","FastAPI",Maplibre, scipy,"Python","PostgreSQL"]
 order: 2
 year: 2026
 category: "AI and Fullstack"
-role: "Developer"
-services: ["Placeholder"]
+role: "Full-Stack Developer"
+services: ["Web Development", "Full-Stack"]
 ---
 
 ## About the Project
 
-Not finished yet.
+CrisisMap shows live disasters in Portugal on one map: wildfires, earthquakes, storm, heavy-rain and heat warnings.
+A FastAPI backend estimates fire spread from real wind data and draws a likely and a possible zone, tested 
+against real past fires.
+Protected areas and villages are checked against the zones, and escape routes are calculated on 
+OpenStreetMap roads with Dijkstra (scipy).
+An AI assistant explains the topic, map spot or event the user selects.
 
-[View on GitHub](https://github.com/AmirGireev)
+[View the live site](https://crisis-map-one.vercel.app)
