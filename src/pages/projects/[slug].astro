@@ -7,15 +7,27 @@ export async function getStaticPaths() {
     return import.meta.env.PROD ? data.draft !== true : true;
   });
 
-  return allProjects.map((project) => ({
-    params: { slug: project.id.replace(/\.mdx?$/, '') },
-    props: {
-      project,
-      related: allProjects
-        .filter((p) => p.id !== project.id)
-        .slice(0, 3),
-    },
-  }));
+  // FolderCity and Crisis Map point to each other first, then to the same two others.
+  const pinnedRelated: Record<string, string[]> = {
+    foldercity: ['crisis_map', '3d_model', 'mail-assistant'],
+    crisis_map: ['foldercity', '3d_model', 'mail-assistant'],
+  };
+
+  return allProjects.map((project) => {
+    const slug = project.id.replace(/\.mdx?$/, '');
+    const others = allProjects.filter((p) => p.id !== project.id);
+    const pinned = pinnedRelated[slug.toLowerCase()];
+    const related = pinned
+      ? pinned
+          .map((id) => others.find((p) => p.id.toLowerCase() === id))
+          .filter((p): p is (typeof others)[number] => Boolean(p))
+      : others.slice(0, 3);
+
+    return {
+      params: { slug },
+      props: { project, related },
+    };
+  });
 }
 
 const { project, related } = Astro.props;
