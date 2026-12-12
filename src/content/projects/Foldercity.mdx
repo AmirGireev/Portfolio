@@ -12,19 +12,34 @@ services: ["Web Development", "Full-Stack"]
 ---
 
 ## About the Project
-FolderCity shows a code base as a 3D city.
-Folders become platforms and files become buildings.
-Built with React Three Fiber and a FastAPI backend.
 
-<video src="/foldercity-city.mp4" autoplay loop muted playsinline aria-label="Orbiting the FolderCity 3D city" style="width:100%;border-radius:0.75rem;"></video>
+FolderCity shows a code base as a 3D city. Folders become platforms and files become buildings. Built with React Three Fiber and a FastAPI backend.
 
-It analyzes imports, API routes and database access with tree-sitter.
-The code is checked for lint and rule findings, and affected buildings are marked in the city.
+### 1. Your code as a 3D city
 
-<video src="/foldercity-analysis.mp4" autoplay loop muted playsinline aria-label="Import lines and findings shown in the FolderCity 3D city" style="width:100%;border-radius:0.75rem;"></video>
+A code folder or GitHub repo becomes an interactive 3D city that you can explore.
+
+<figure>
+  <video src="/foldercity-city.mp4" autoplay loop muted playsinline aria-label="Orbiting the FolderCity 3D city"></video>
+  <figcaption>Orbiting the generated city</figcaption>
+</figure>
+
+### 2. Imports and findings
+
+FolderCity analyzes imports, API routes and database access with tree-sitter. The code is checked for lint and rule findings, and affected buildings are marked in the city.
+
+<figure>
+  <video src="/foldercity-analysis.mp4" autoplay loop muted playsinline aria-label="Import lines and findings shown in the FolderCity 3D city"></video>
+  <figcaption>Import lines and findings shown directly in the city</figcaption>
+</figure>
+
+### 3. AI assistant
 
 An AI assistant based on embeddings and pgvector answers questions about the code.
 
-<video src="/foldercity-assistant.mp4" autoplay loop muted playsinline aria-label="Asking the FolderCity AI assistant a question about the code" style="width:100%;border-radius:0.75rem;"></video>
+<figure>
+  <video src="/foldercity-assistant.mp4" autoplay loop muted playsinline aria-label="Asking the FolderCity AI assistant a question about the code"></video>
+  <figcaption>Asking the assistant a question about the code</figcaption>
+</figure>
 
 [View the live site](https://folder-city-two.vercel.app)
