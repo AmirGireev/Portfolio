@@ -13,11 +13,30 @@ services: ["Web Development", "Full-Stack"]
 
 ## About the Project
 
-CrisisMap shows live disasters in Portugal on one map: wildfires, earthquakes, storm, heavy-rain and heat warnings.
-A FastAPI backend estimates fire spread from real wind data and draws a likely and a possible zone, tested 
-against real past fires.
-Protected areas and villages are checked against the zones, and escape routes are calculated on 
-OpenStreetMap roads with Dijkstra (scipy).
+CrisisMap shows live wildfires, earthquakes, storms, floods and heat warnings in Portugal.
+
+### 1. Disasters on one map
+
+A FastAPI backend estimates fire spread from wind data. Escape routes are calculated on OpenStreetMap roads with Dijkstra (scipy).
+
+<figure>
+  <video src="/crisismap-map.mp4" autoplay loop muted playsinline aria-label="Live events, fire spread zones and escape routes on the CrisisMap map of Portugal"></video>
+</figure>
+
+### 2. Accuracy check
+
+The fire spread estimates are tested against real past fires.
+
+<figure>
+  <video src="/crisismap-accuracy.mp4" autoplay loop muted playsinline aria-label="Estimated fire zones compared with real burned areas"></video>
+</figure>
+
+### 3. AI assistant
+
 An AI assistant explains the topic, map spot or event the user selects.
+
+<figure>
+  <video src="/crisismap-assistant.mp4" autoplay loop muted playsinline aria-label="Asking the CrisisMap AI assistant about a fire"></video>
+</figure>
 
 [View the live site](https://crisis-map-one.vercel.app)
