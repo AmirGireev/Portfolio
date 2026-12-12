@@ -1,6 +1,6 @@
 ---
 title: "FolderCity"
-description: "A web app that turns a code folder or GitHub repo into an interactive 3D city with an AI assistant."
+description: "A web app that turns a code folder or GitHub repo into an interactive 3D city."
 repo: "https://github.com/AmirGireev/FolderCity"
 url: "https://folder-city-two.vercel.app"
 tags: ["Next.js","Three.js","FastAPI","Python","PostgreSQL"]
@@ -13,10 +13,18 @@ services: ["Web Development", "Full-Stack"]
 
 ## About the Project
 FolderCity shows a code base as a 3D city.
-folders become platforms and files become buildings.
-Built with React Three Fiber and a FastAPI backend. 
-it analyzes imports, API routes and database access with tree-sitter. 
-The code is checked for lint and rule findings and affected buildings are marked in the city. 
+Folders become platforms and files become buildings.
+Built with React Three Fiber and a FastAPI backend.
+
+![Orbiting the FolderCity 3D city](/foldercity-city.gif)
+
+It analyzes imports, API routes and database access with tree-sitter.
+The code is checked for lint and rule findings, and affected buildings are marked in the city.
+
+![Import lines and findings shown in the FolderCity 3D city](/foldercity-analysis.gif)
+
 An AI assistant based on embeddings and pgvector answers questions about the code.
+
+![Asking the FolderCity AI assistant a question about the code](/foldercity-assistant.gif)
 
 [View the live site](https://folder-city-two.vercel.app)
