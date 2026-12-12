@@ -790,14 +790,7 @@
     width: 100%;
     height: auto;
     border-radius: var(--radius-lg);
-    border: 1px solid var(--color-border);
-  }
-
-  .prose figcaption {
-    margin-top: 0.75em;
-    font-size: 0.875em;
-    text-align: center;
-    color: var(--color-foreground-muted);
+    border: 2px solid var(--color-border);
   }
 
   .prose hr {
